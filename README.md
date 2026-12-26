@@ -30,7 +30,7 @@ AI 可以逐一回答你提出的问题，却把**发现接下来该问什么、
 
 这份指引由人和 AI 共同编写。它能影响模型如何运用已有能力，实际效果取决于模型和对话情境。
 
-[TRY.md](TRY.md) 收录了可逐轮试用的对话、对照方法和复盘，包括启用指引后依然出现的失误。也可以不安装，直接复制 [SKILL.md](skills/speak-human/SKILL.md) 中从「说人话」标题开始的正文，在新对话中请模型按这份约定交流。
+[TRY.md](TRY.md) 收录了可逐轮试用的对话、对照方法和复盘。也可以不安装，直接复制 [SKILL.md](skills/speak-human/SKILL.md) 中从「说人话」标题开始的正文，在新对话中请模型按这份约定交流。
 
 ## 安装
 
@@ -62,7 +62,7 @@ AI 可以逐一回答你提出的问题，却把**发现接下来该问什么、
 ## 理论依据
 
 - [Implicature · Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/implicature/) · 会话含义与合作原则。
-- [Clark 与 Brennan，Grounding in Communication](https://www.cs.cmu.edu/~illah/CLASSDOCS/Clark91.pdf) · 对话中的共同基础与最小协作努力原则
+- [Clark 与 Brennan，Grounding in Communication](https://www.cs.cmu.edu/~illah/CLASSDOCS/Clark91.pdf) · 对话中的共同基础与最小协作努力原则。
 - [Evidence · Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/evidence/) · 认识论中的证据与辩护。
 - [Finding Common Ground](https://aclanthology.org/2023.findings-emnlp.551/) · 在对话中追踪双方各自认为已经达成共识的内容。
 - [LLMs Get Lost In Multi-Turn Conversation](https://arxiv.org/abs/2505.06120) · 多轮任务中的早期假设与后续纠错。
