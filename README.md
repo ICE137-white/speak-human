@@ -52,17 +52,20 @@ AI 可以逐一回答你提出的问题，却把**发现接下来该问什么、
 
 上述路径参考了本文件发布时各产品的使用说明，可能随后续产品版本更新而失效。不同产品和账号的入口可能不同。找不到上传入口时，用上面复制正文的方法即可。如果想停用，在对应产品里关闭或移除这项 Skill。手动安装的版本可移走刚才复制的文件夹。
 
-## 延伸阅读
+## 几篇启发我们的文章
+
+- [老舍《我怎样学习语言》](https://zh.wikisource.org/zh-hans/我怎樣學習語言) · 一个术语换不成白话时，整句话可以换个说法。
+- [The question-response system in Mandarin conversation](https://benjamins.com/catalog/prag.20019.wan) · 同样是问句，说话的人可能在做不同的事。
+- [Universal Principles in the Repair of Communication Problems](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136100) · 没听懂时，尽量指出具体卡在哪儿。
+- [Google SRE，Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) · 先做哪项检查，得看它能帮你分清什么，又可能影响什么。
+
+## 理论依据
 
 - [Implicature · Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/implicature/) · 会话含义与合作原则。
+- [Clark 与 Brennan，Grounding in Communication](https://www.cs.cmu.edu/~illah/CLASSDOCS/Clark91.pdf) · 对话中的共同基础与最小协作努力原则
 - [Evidence · Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/evidence/) · 认识论中的证据与辩护。
 - [Finding Common Ground](https://aclanthology.org/2023.findings-emnlp.551/) · 在对话中追踪双方各自认为已经达成共识的内容。
 - [LLMs Get Lost In Multi-Turn Conversation](https://arxiv.org/abs/2505.06120) · 多轮任务中的早期假设与后续纠错。
-- [老舍《我怎样学习语言》](https://zh.wikisource.org/zh-hans/我怎樣學習語言) · 一个术语换不成白话时，整句话可以换个说法。
-- [The question-response system in Mandarin conversation](https://benjamins.com/catalog/prag.20019.wan) · 同样是问句，说话的人可能在做不同的事。
-- [Clark 与 Brennan，Grounding in Communication](https://www.cs.cmu.edu/~illah/CLASSDOCS/Clark91.pdf) · 把两个人为达成理解付出的工夫一起算进去。
-- [Universal Principles in the Repair of Communication Problems](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136100) · 没听懂时，尽量指出具体卡在哪儿。
-- [Google SRE，Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) · 先做哪项检查，得看它能帮你分清什么，又可能影响什么。
 
 ## 许可
 
