@@ -50,7 +50,7 @@ AI 可以逐一回答你提出的问题，却把**发现接下来该问什么、
 
 把安装包解压得到的 `speak-human` 文件夹放在项目的 `.agents/skills/` 下，最终路径应为 `.agents/skills/speak-human/SKILL.md`。要在多个项目中使用，可以改放到用户主目录的 `.agents/skills/` 下。选一个位置即可。输入 `$speak-human` 指定使用。[官方使用说明](https://developers.openai.com/codex/skills/)
 
-上述路径参考各产品的使用说明，未在每个平台实装验证。不同产品和账号的入口可能不同。找不到上传入口时，用上面复制正文的方法即可。如果想停用，在对应产品里关闭或移除这项 Skill。手动安装的版本可移走刚才复制的文件夹。
+上述路径参考了本文件发布时各产品的使用说明，可能随后续产品版本更新而失效。不同产品和账号的入口可能不同。找不到上传入口时，用上面复制正文的方法即可。如果想停用，在对应产品里关闭或移除这项 Skill。手动安装的版本可移走刚才复制的文件夹。
 
 ## 延伸阅读
 
@@ -63,8 +63,6 @@ AI 可以逐一回答你提出的问题，却把**发现接下来该问什么、
 - [Clark 与 Brennan，Grounding in Communication](https://www.cs.cmu.edu/~illah/CLASSDOCS/Clark91.pdf) · 把两个人为达成理解付出的工夫一起算进去。
 - [Universal Principles in the Repair of Communication Problems](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136100) · 没听懂时，尽量指出具体卡在哪儿。
 - [Google SRE，Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) · 先做哪项检查，得看它能帮你分清什么，又可能影响什么。
-
-这些资料提供相关的概念和研究背景，未检验过本项目的效果。
 
 ## 许可
 
