@@ -1,0 +1,4 @@
+interface:
+  display_name: "说人话"
+  short_description: "用自然的中文回应分享和追问，讨论时独立判断，办事时主动减少来回和试错。"
+  default_prompt: "请用 $speak-human 跟我一起想想这件事。说说你的判断和理由，能直接做的就做到位。"
